@@ -895,6 +895,87 @@
       font-size: 20px; font-weight: 400; line-height: 1.65; color: rgba(219, 228, 240, 0.90);
     }
 
+    /* --- SLIDE 25 (data-slide="24"): PARTICLE '?' + KINETIC MỜI ĐẶT CÂU HỎI --- */
+    .slide[data-slide="24"] {
+      padding: 0;
+      background: #06090f;
+      cursor: pointer;
+    }
+    .slide[data-slide="24"] .s25-title {
+      position: absolute;
+      left: 92px;
+      top: 196px;
+      z-index: 4;
+      margin: 0;
+      font-family: 'Be Vietnam Pro', system-ui, sans-serif;
+      font-size: 126px !important;
+      font-weight: 900 !important;
+      line-height: 1.22 !important;
+      letter-spacing: -0.02em;
+      color: #f8fafc;
+      text-align: left;
+      pointer-events: none;
+    }
+    .slide[data-slide="24"] .s25-line {
+      display: flex;
+      gap: 34px;
+      white-space: nowrap;
+    }
+    .slide[data-slide="24"] .s25-word {
+      display: flex;
+    }
+    .slide[data-slide="24"] .s25-ch {
+      display: inline-block;
+      opacity: 0;
+      animation:
+        s25Drop 0.8s cubic-bezier(0.2, 1.6, 0.35, 1) forwards,
+        s25Wave 3.6s ease-in-out infinite;
+    }
+    .slide[data-slide="24"] .s25-line + .s25-line .s25-ch {
+      color: var(--gold);
+      text-shadow: 0 0 34px rgba(245, 196, 81, 0.44);
+    }
+    @keyframes s25Drop {
+      from {
+        opacity: 0;
+        transform: translateY(-82px) rotate(-20deg) scale(1.48);
+      }
+      to {
+        opacity: 1;
+        transform: none;
+      }
+    }
+    @keyframes s25Wave {
+      0%, 70%, 100% { transform: translateY(0); }
+      80% { transform: translateY(-14px); }
+    }
+    .slide[data-slide="24"] .s25-bar {
+      position: absolute;
+      left: 98px;
+      top: 536px;
+      z-index: 4;
+      width: 520px;
+      height: 10px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--cyan), var(--gold), var(--emerald), var(--cyan));
+      background-size: 200% 100%;
+      box-shadow: 0 2px 20px rgba(56, 189, 248, 0.32);
+      transform-origin: left;
+      pointer-events: none;
+    }
+    .slide[data-slide="24"].active .s25-bar {
+      animation:
+        s25BarGrow 0.9s 1.25s both cubic-bezier(0.16, 1, 0.3, 1),
+        s25BarFlow 3.2s linear infinite;
+    }
+    @keyframes s25BarGrow {
+      from { transform: scaleX(0); }
+      to { transform: scaleX(1); }
+    }
+    @keyframes s25BarFlow {
+      to { background-position: 200% 0; }
+    }
+
     /* --- ALWAYS-VISIBLE MOTION GRAPHIC SPLIT LAYOUTS --- */
     .split-2 { position: relative; }
     .split-2 .formula-hero {
@@ -1962,7 +2043,7 @@
             <span class="s01-pill s01-pill--violet">Niên kim</span>
           </div>
         </div>
-        <div class="slide-num">01 / 24</div>
+        <div class="slide-num">01 / 25</div>
       </section>
 
       <!-- ==================== SLIDE 02: VIDEO DẪN NHẬP (3X IN 3 YEARS) ==================== -->
@@ -1986,28 +2067,13 @@
           <div class="s02-prog-track"><div class="s02-prog-fill" id="s02ProgFill"></div></div>
 
           <div class="s02-hook-overlay step" id="s02HookOverlay">
-            <div class="s02-hook-badge">CÂU HỎI DẪN NHẬP</div>
             <div class="s02-hook-title">
               <span class="accent-gold">Nhân 3 tiền trong tài khoản</span> sau 3 năm &mdash;<br>
               <span class="accent-emerald">Cơ hội đổi đời</span> hay <span class="accent-coral">cái bẫy lãi suất?</span>
             </div>
-            <div class="s02-hook-pillars">
-              <div class="s02-pillar" style="--p-col: var(--cyan);">
-                <div class="s02-pillar-k" style="display:flex;align-items:center;gap:6px;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3l8 4v5c0 5-3.5 9-8 10-4.5-1-8-5-8-10V7l8-4z"/></svg>01 · QUY LUẬT RỦI RO</div>
-                <p class="s02-pillar-t">Lợi nhuận kỳ vọng ↑ luôn đi kèm rủi ro ↑.</p>
-              </div>
-              <div class="s02-pillar" style="--p-col: var(--gold);">
-                <div class="s02-pillar-k" style="display:flex;align-items:center;gap:6px;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="3 17 9 11 13 15 21 7"/><polyline points="15 7 21 7 21 13"/></svg>02 · TOÁN HỌC LÃI KÉP</div>
-                <p class="s02-pillar-t">Nhân 3 tiền trong tài khoản sau 3 năm cần <b>r = ?%/năm</b>.</p>
-              </div>
-              <div class="s02-pillar" style="--p-col: var(--emerald);">
-                <div class="s02-pillar-k" style="display:flex;align-items:center;gap:6px;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>03 · KẾ HOẠCH &amp; NIÊN KIM</div>
-                <p class="s02-pillar-t">Tích lũy bền vững, không sập bẫy lãi ảo.</p>
-              </div>
-            </div>
           </div>
         </div>
-        <div class="slide-num">02 / 24</div>
+        <div class="slide-num">02 / 25</div>
       </section>
 
       <!-- ==================== SLIDE 03 (MỤC LỤC): ULTRA-MINIMAL MỤC LỤC ==================== -->
@@ -2086,7 +2152,7 @@
             </div>
           </div>
         </div>
-        <div class="slide-num">03 / 24</div>
+        <div class="slide-num">03 / 25</div>
       </section>
 
       <!-- ==================== SLIDE 03: KHÁI NIỆM ĐẦU TƯ ==================== -->
@@ -2147,7 +2213,7 @@
           </div>
         </div>
         <div class="source-note">Nguồn lý thuyết: SGK Chuyên đề học tập Toán 12 (Bài 7)</div>
-        <div class="slide-num">04 / 24</div>
+        <div class="slide-num">04 / 25</div>
       </section>
 
       <!-- ==================== SLIDE 05: 7 KÊNH (1/2 - ESCALATOR) ==================== -->
@@ -2206,7 +2272,7 @@
           </div>
         </div>
         <div class="source-note">Nguồn: SGK Chuyên đề Toán 12 · Ảnh minh họa: Unsplash &amp; tư liệu nhóm</div>
-        <div class="slide-num">05 / 24</div>
+        <div class="slide-num">05 / 25</div>
       </section>
 
       <!-- ==================== SLIDE 06: 7 KÊNH (2/2 - REALISTIC OHLC MARKET HUB) ==================== -->
@@ -2261,7 +2327,7 @@
           </div>
         </div>
         <div class="source-note">Nguồn số liệu: Báo cáo thị trường hằng tháng 01/2024–12/2025 · UBCKNN (ssc.gov.vn) &amp; Sở GDCK TP.HCM (HOSE) · Ảnh: Unsplash</div>
-        <div class="slide-num">06 / 24</div>
+        <div class="slide-num">06 / 25</div>
       </section>
 
       <!-- ==================== SLIDE 06: 6 VẤN ĐỀ (1/2) ==================== -->
@@ -2311,7 +2377,7 @@
           </div>
         </div>
         <div class="source-note">Nguồn CPI bình quân 2022–2025: 3,33%/năm · Cục Thống kê (GSO/NSO): 2022 (3,15%), 2023 (3,25%), 2024 (3,63%), 2025 (3,31%)</div>
-        <div class="slide-num">07 / 24</div>
+        <div class="slide-num">07 / 25</div>
       </section>
 
       <!-- ==================== SLIDE 07: 6 VẤN ĐỀ (2/2) ==================== -->
@@ -2357,7 +2423,7 @@
           </div>
         </div>
         <div class="source-note" id="s08SourceNote">Nguồn thanh khoản: Tổng công ty Lưu ký &amp; Bù trừ chứng khoán VN (VSDC · chu kỳ T+2)</div>
-        <div class="slide-num">08 / 24</div>
+        <div class="slide-num">08 / 25</div>
       </section>
 
       <!-- ==================== SLIDE 08: 5 NGUYÊN TẮC ==================== -->
@@ -2393,7 +2459,7 @@
           </div>
         </div>
         <div class="source-note">Nguồn lý thuyết: SGK Chuyên đề học tập Toán 12 (Bài 7)</div>
-        <div class="slide-num">09 / 24</div>
+        <div class="slide-num">09 / 25</div>
       </section>
 
       <!-- ==================== SLIDE 10: CÔNG THỨC LÃI KÉP GỐC (4-COLUMN ORTHOGONAL TREE) ==================== -->
@@ -2445,7 +2511,7 @@
           </div>
         </div>
         <div class="source-note">Nguồn công thức: SGK Chuyên đề học tập Toán 12 (Bài 7)</div>
-        <div class="slide-num">10 / 24</div>
+        <div class="slide-num">10 / 25</div>
       </section>
 
       <!-- ==================== SLIDE 11: a) LÃI SUẤT r + VD BẠN GIANG (PROBLEM-FIRST 4 STEPS) ==================== -->
@@ -2477,7 +2543,7 @@
           </div>
         </div>
         <div class="source-note">Nguồn bài toán: SGK Chuyên đề học tập Toán 12 (Bài 7)</div>
-        <div class="slide-num">11 / 24</div>
+        <div class="slide-num">11 / 25</div>
       </section>
 
       <!-- ==================== SLIDE 12: b) THỜI GIAN N + VD PHƯỚC KAKA (PROBLEM-FIRST 4 STEPS) ==================== -->
@@ -2513,7 +2579,7 @@
           </div>
         </div>
         <div class="source-note">Nguồn bài toán: SGK Chuyên đề học tập Toán 12 (Bài 7 · điều chỉnh tên nhân vật Phước KaKa)</div>
-        <div class="slide-num">12 / 24</div>
+        <div class="slide-num">12 / 25</div>
       </section>
 
       <!-- ==================== SLIDE 13: SPECIAL ZOOM-IN MISCONCEPTION (PHƯỚC KAKA) ==================== -->
@@ -2541,7 +2607,7 @@
           </div>
         </div>
         <div class="source-note">Nguồn kiểm chứng: $P(1{,}08)^{14} \approx 2{,}937P$ · $P(1{,}08)^{15} \approx 3{,}172P$</div>
-        <div class="slide-num">13 / 24</div>
+        <div class="slide-num">13 / 25</div>
       </section>
 
       <!-- ==================== SLIDE 14: c) GIÁ TRỊ HIỆN TẠI P + VD BẠN BẢO (PROBLEM-FIRST 4 STEPS) ==================== -->
@@ -2598,7 +2664,7 @@
           </div>
         </div>
         <div class="source-note">Nguồn bài toán: SGK Chuyên đề học tập Toán 12 (Bài 7)</div>
-        <div class="slide-num">14 / 24</div>
+        <div class="slide-num">14 / 25</div>
       </section>
 
       <!-- ==================== SLIDE 15: BẢNG TỔNG HỢP 3 BÀI TOÁN ==================== -->
@@ -2709,7 +2775,7 @@
         </div>
 
         <div class="source-note">Nguồn tổng hợp: SGK Chuyên đề học tập Toán 12 (Bài 7)</div>
-        <div class="slide-num">15 / 24</div>
+        <div class="slide-num">15 / 25</div>
       </section>
 
       <!-- ==================== SLIDE 16: VD THỰC TẾ 1 (APP QUẢNG CÁO) ==================== -->
@@ -2734,7 +2800,7 @@
           </div>
         </div>
         <div class="source-note">Nguồn đối chiếu: Tham chiếu lãi suất tiết kiệm thương mại VN (~5–7%/năm, NHNN &amp; Big4)</div>
-        <div class="slide-num">16 / 24</div>
+        <div class="slide-num">16 / 25</div>
       </section>
 
       <!-- ==================== SLIDE 17: VD THỰC TẾ 2 (LAPTOP 30 TRIỆU) ==================== -->
@@ -2761,7 +2827,7 @@
           </div>
         </div>
         <div class="source-note">Nguồn ví dụ: Bài toán tình huống mở rộng theo công thức SGK Toán 12 (ghép lãi quý n = 4)</div>
-        <div class="slide-num">17 / 24</div>
+        <div class="slide-num">17 / 25</div>
       </section>
 
       <!-- ==================== SLIDE 18: PHẦN III - KHÁI NIỆM & 3 LOẠI KẾ HOẠCH TÀI CHÍNH ==================== -->
@@ -2814,7 +2880,7 @@
           </div>
         </div>
         <div class="source-note">Nguồn lý thuyết: SGK Chuyên đề học tập Toán 12 (Bài 7)</div>
-        <div class="slide-num">18 / 24</div>
+        <div class="slide-num">18 / 25</div>
       </section>
 
       <!-- ==================== SLIDE 19: QUY TRÌNH 4 BƯỚC & 5 LỢI ÍCH ==================== -->
@@ -2882,7 +2948,7 @@
           </div>
         </div>
         <div class="source-note">Nguồn lý thuyết: SGK Chuyên đề học tập Toán 12 (Bài 7) · Minh họa quy tắc 50/30/20 (E. Warren)</div>
-        <div class="slide-num">19 / 24</div>
+        <div class="slide-num">19 / 25</div>
       </section>
 
       <!-- ==================== SLIDE 20: KIẾN THỨC VỀ NIÊN KIM ==================== -->
@@ -2911,7 +2977,7 @@
           </div>
         </div>
         <div class="source-note">Nguồn công thức: SGK Chuyên đề học tập Toán 12 (Bài 7)</div>
-        <div class="slide-num">20 / 24</div>
+        <div class="slide-num">20 / 25</div>
       </section>
 
       <!-- ==================== SLIDE 21: BÀI TẬP 3.17 ANH DƯƠNG (PHẦN a) ==================== -->
@@ -2966,7 +3032,7 @@
           </div>
         </div>
         <div class="source-note">Nguồn bài toán: Bài 3.17a (trang 68) · SGK Chuyên đề học tập Toán 12 (Kết nối tri thức)</div>
-        <div class="slide-num">21 / 24</div>
+        <div class="slide-num">21 / 25</div>
       </section>
 
       <!-- ==================== SLIDE 22: BÀI TẬP 3.17 ANH DƯƠNG (PHẦN b) ==================== -->
@@ -3022,7 +3088,7 @@
           </div>
         </div>
         <div class="source-note">Nguồn bài toán: Bài 3.17b (trang 68) · SGK Chuyên đề học tập Toán 12 (Kết nối tri thức)</div>
-        <div class="slide-num">22 / 24</div>
+        <div class="slide-num">22 / 25</div>
       </section>
 
       <!-- ==================== SLIDE 23: TỔNG KẾT 4 TRỤ CỘT ==================== -->
@@ -3064,7 +3130,7 @@
           </div>
         </div>
         <div class="source-note">Tổng hợp kiến thức: Chuyên đề 3 · Bài 7 · Toán 12</div>
-        <div class="slide-num">23 / 24</div>
+        <div class="slide-num">23 / 25</div>
       </section>
 
       <!-- ==================== SLIDE 24: KẾT THÚC ==================== -->
@@ -3079,7 +3145,15 @@
             Kiến thức toán học hôm nay là nền tảng cho những quyết định tài chính <b>tỉnh táo</b> và <b>tự chủ</b> trong tương lai.
           </p>
         </div>
-        <div class="slide-num">24 / 24</div>
+        <div class="slide-num">24 / 25</div>
+      </section>
+
+      <!-- ==================== SLIDE 25: MỜI ĐẶT CÂU HỎI ==================== -->
+      <section class="slide tr-curtain" data-slide="24">
+        <canvas id="cvS25" style="position:absolute; inset:0; width:100%; height:100%; z-index:1;"></canvas>
+        <h1 class="s25-title" id="s25Title" aria-label="Mời đặt câu hỏi"></h1>
+        <div class="s25-bar" aria-hidden="true"></div>
+        <div class="slide-num">25 / 25</div>
       </section>
 
     </div>
@@ -3232,7 +3306,7 @@
       (function mountBroadcastHud() {
         const total = slides.length;
         slides.forEach((sl, i) => {
-          if (i < 2 || i >= total - 1) return;
+          if (i < 2 || i >= total - 2) return;
           let partIdx = 0, label = 'TỔNG QUAN', col = '#38bdf8';
           if (i >= 3 && i <= 8)       { partIdx = 1; label = 'PHẦN 01/04 · ĐẦU TƯ';   col = '#38bdf8'; }
           else if (i >= 9 && i <= 16) { partIdx = 2; label = 'PHẦN 02/04 · LÃI KÉP';  col = '#f5c451'; }
@@ -3475,6 +3549,7 @@
         slideStartTime = performance.now();
         stepStartTime = slideStartTime;
         syncIntroHookVideo(nextIdx);
+        if (nextIdx === 24 && typeof window._s25Reset === 'function') window._s25Reset();
         const holdFirst = nextEl.dataset.holdFirstStep === 'true';
         if (!showAllSteps && !holdFirst && steps.length > 0) {
           setTimeout(() => {
@@ -3521,6 +3596,9 @@
         else if (['ArrowLeft', 'PageUp', 'Backspace'].includes(k)) { e.preventDefault(); prevAction(); }
         else if (k === 'Home') { e.preventDefault(); goToSlide(0, false); }
         else if (k === 'End') { e.preventDefault(); goToSlide(slides.length - 1, true); }
+        else if ((k === 'r' || k === 'R') && curSlide === 24 && typeof window._s25Reset === 'function') {
+          e.preventDefault(); window._s25Reset();
+        }
         else if ((k === 'r' || k === 'R') && curSlide === 1) {
           e.preventDefault();
           curStep = 0;
@@ -4910,6 +4988,313 @@
             ctx.font = '700 22px "JetBrains Mono", monospace'; ctx.textAlign = 'center';
             ctx.fillText(sym, cx + Math.cos(ang) * rx, cy + Math.sin(ang) * ry);
           });
+        }
+
+        else if (idx === 24) {
+          // SLIDE 25 (data-slide="24"): Particle '?' + Kinetic "MỜI ĐẶT CÂU HỎI" (Redesigned Obsidian Grid BG + Broadcast Frame Border)
+          const c = prepCanvas('cvS25'); if (!c) return;
+          const { ctx: x, w: W, h: H } = c;
+          const TAU = Math.PI * 2;
+          const COL = ['#38bdf8', '#f5c451', '#34d399', '#f8fafc'];
+          const rnd = (a, b) => a + Math.random() * (b - a);
+
+          if (!drawSlide._s25Engine) {
+            const titleEl = document.getElementById('s25Title');
+            const s25Section = slides[24];
+            const state = {
+              dots: [], sparks: [], waves: [], bubbles: [],
+              stars: Array.from({ length: 145 }, () => ({ a: rnd(0, TAU), r: rnd(20, 800), v: rnd(0.3, 1.5) })),
+              start: performance.now(),
+              last: performance.now(),
+              nextAuto: 0
+            };
+
+            function buildTitle() {
+              if (!titleEl) return;
+              let i = 0;
+              titleEl.innerHTML = ['MỜI ĐẶT', 'CÂU HỎI'].map((line) =>
+                '<div class="s25-line">' + line.split(' ').map((w) =>
+                  '<span class="s25-word">' + [...w].map((ch) => {
+                    const d = 0.28 + i++ * 0.068;
+                    return `<span class="s25-ch" style="animation-delay:${d.toFixed(3)}s,${(d + 2).toFixed(3)}s">${ch}</span>`;
+                  }).join('') + '</span>'
+                ).join('') + '</div>'
+              ).join('');
+            }
+
+            function sampleQ() {
+              const o = document.createElement('canvas');
+              o.width = o.height = 500;
+              const g = o.getContext('2d');
+              g.font = '900 470px "Be Vietnam Pro", Arial, sans-serif';
+              g.textAlign = 'center';
+              g.textBaseline = 'middle';
+              g.fillText('?', 250, 265);
+              const data = g.getImageData(0, 0, 500, 500).data;
+              const pts = [];
+              for (let py = 0; py < 500; py += 9) {
+                for (let px = 0; px < 500; px += 9) {
+                  if (data[(py * 500 + px) * 4 + 3] > 128) pts.push([px + 730, py + 105]);
+                }
+              }
+              return pts;
+            }
+
+            function reset() {
+              state.start = performance.now();
+              state.last = state.start;
+              state.nextAuto = state.start + 2600;
+              state.dots = sampleQ().map((p, i) => ({
+                tx: p[0], ty: p[1],
+                x: rnd(0, W), y: rnd(0, H),
+                vx: 0, vy: 0,
+                c: COL[i % 3],
+                s: rnd(2.4, 4.3),
+                p: rnd(0, TAU)
+              }));
+              state.bubbles = Array.from({ length: 9 }, (_, i) => ({
+                x: rnd(60, 1220), y: 720 + i * 105,
+                r: rnd(18, 36), v: rnd(0.48, 1.05),
+                c: COL[i % 3], p: rnd(0, TAU)
+              }));
+              state.sparks = [];
+              state.waves = [];
+              buildTitle();
+            }
+
+            function burst(px, py, n = 56) {
+              state.waves.push({ x: px, y: py, r: 0 });
+              for (let i = 0; i < n; i++) {
+                const a = rnd(0, TAU), v = rnd(2, 10.5);
+                state.sparks.push({
+                  x: px, y: py,
+                  vx: Math.cos(a) * v, vy: Math.sin(a) * v,
+                  life: 1, c: COL[i % 4], rot: rnd(0, TAU)
+                });
+              }
+              for (const d of state.dots) {
+                const dx = d.x - px, dy = d.y - py, l = Math.hypot(dx, dy) || 1;
+                if (l < 260) {
+                  d.vx += (dx / l) * (260 - l) * 0.08;
+                  d.vy += (dy / l) * (260 - l) * 0.08;
+                }
+              }
+            }
+
+            if (s25Section) {
+              s25Section.addEventListener('pointerdown', (e) => {
+                if (curSlide !== 24) return;
+                const r = s25Section.getBoundingClientRect();
+                if (r.width > 0 && r.height > 0) {
+                  burst(((e.clientX - r.left) * W) / r.width, ((e.clientY - r.top) * H) / r.height, 56);
+                }
+              });
+            }
+
+            window._s25Reset = reset;
+            drawSlide._s25Engine = { state, reset, burst };
+            reset();
+          }
+
+          const { state, burst } = drawSlide._s25Engine;
+          const now = performance.now();
+          const k = Math.min(3, Math.max(0, now - state.last) / 16.67);
+          state.last = now;
+          const t = Math.max(0, now - state.start) / 1000;
+
+          function glow(px, py, r, col) {
+            const g = x.createRadialGradient(px, py, 0, px, py, r);
+            g.addColorStop(0, col);
+            g.addColorStop(1, 'rgba(6, 9, 15, 0)');
+            x.fillStyle = g;
+            x.fillRect(px - r, py - r, r * 2, r * 2);
+          }
+
+          // 1. Redesigned Deep Obsidian-Navy Background (matching Slides 01..24)
+          x.globalCompositeOperation = 'source-over';
+          const bgG = x.createRadialGradient(W * 0.68, H * 0.48, 40, W * 0.5, H * 0.5, 860);
+          bgG.addColorStop(0, '#0e1b30');
+          bgG.addColorStop(0.55, '#070c16');
+          bgG.addColorStop(1, '#04070d');
+          x.fillStyle = bgG;
+          x.fillRect(0, 0, W, H);
+
+          // Harmonized subtle nebula glows (Cyan, Gold, Emerald)
+          glow(260 + Math.sin(t * 0.45) * 140, 150 + Math.cos(t * 0.38) * 75, 480, 'rgba(56, 189, 248, 0.14)');
+          glow(1010 + Math.cos(t * 0.35) * 120, 520 + Math.sin(t * 0.5) * 85, 470, 'rgba(245, 196, 81, 0.12)');
+          glow(620 + Math.sin(t * 0.28) * 220, 710, 440, 'rgba(52, 211, 153, 0.10)');
+
+          // Precision 40px mathematical coordinate micro-grid
+          x.save();
+          x.strokeStyle = 'rgba(148, 163, 184, 0.055)';
+          x.lineWidth = 1;
+          for (let gx = 40; gx < W; gx += 40) {
+            x.beginPath(); x.moveTo(gx, 0); x.lineTo(gx, H); x.stroke();
+          }
+          for (let gy = 40; gy < H; gy += 40) {
+            x.beginPath(); x.moveTo(0, gy); x.lineTo(W, gy); x.stroke();
+          }
+          x.restore();
+
+          // 2. Additive Motion Layer (Radial stars, rays, orbital rings, particle '?', bubbles, bursts)
+          x.globalCompositeOperation = 'lighter';
+          for (const s of state.stars) {
+            s.r += s.v * k * (1 + s.r / 160);
+            if (s.r > 850) s.r = 20;
+            const cos = Math.cos(s.a), sin = Math.sin(s.a), len = s.r * 0.045;
+            x.strokeStyle = `rgba(186, 230, 253, ${Math.min(0.45, s.r / 920).toFixed(3)})`;
+            x.lineWidth = 1.25;
+            x.beginPath();
+            x.moveTo(980 + cos * s.r, 350 + sin * s.r);
+            x.lineTo(980 + cos * (s.r + len), 350 + sin * (s.r + len));
+            x.stroke();
+          }
+
+          // Rotating light rays & 3 tilted orbital rings behind '?'
+          x.save();
+          x.translate(980, 350);
+          x.rotate(t * 0.12);
+          x.fillStyle = 'rgba(245, 196, 81, 0.045)';
+          for (let i = 0; i < 12; i++) {
+            x.rotate(TAU / 12);
+            x.beginPath(); x.moveTo(0, 0); x.arc(0, 0, 360, -0.085, 0.085); x.fill();
+          }
+          for (let i = 0; i < 3; i++) {
+            x.save();
+            x.rotate(t * (0.25 + i * 0.15) * (i % 2 ? -1 : 1) + i);
+            x.strokeStyle = COL[i];
+            x.globalAlpha = 0.50;
+            x.lineWidth = 1.9;
+            x.beginPath(); x.ellipse(0, 0, 265 + i * 22, 108 + i * 28, 0, 0, TAU); x.stroke();
+            x.globalAlpha = 1;
+            x.fillStyle = COL[i];
+            const a = t * (1.4 + i * 0.3);
+            x.beginPath(); x.arc(Math.cos(a) * (265 + i * 22), Math.sin(a) * (108 + i * 28), 6.5, 0, TAU); x.fill();
+            x.restore();
+          }
+          x.restore();
+
+          // Particles assembling into '?'
+          const beat = 1 + Math.pow(Math.max(0, Math.sin(t * 2.2)), 8) * 0.032;
+          for (const d of state.dots) {
+            const tx = 980 + (d.tx - 980) * beat + Math.sin(t * 2 + d.p) * 2.4;
+            const ty = 350 + (d.ty - 350) * beat + Math.cos(t * 2 + d.p) * 2.4;
+            d.vx = (d.vx + (tx - d.x) * 0.012 * k) * Math.pow(0.88, k);
+            d.vy = (d.vy + (ty - d.y) * 0.012 * k) * Math.pow(0.88, k);
+            d.x += d.vx * k;
+            d.y += d.vy * k;
+            const shine = Math.max(0, Math.sin((d.tx + d.ty) * 0.012 - t * 3));
+            x.fillStyle = shine > 0.93 ? '#ffffff' : d.c;
+            x.beginPath(); x.arc(d.x, d.y, d.s + shine * 1.15, 0, TAU); x.fill();
+          }
+
+          // Floating '?' bubbles
+          x.textAlign = 'center';
+          x.textBaseline = 'middle';
+          for (const b of state.bubbles) {
+            b.y -= b.v * k;
+            if (b.y < -60) { b.y = 780; b.x = rnd(60, 1220); }
+            const bx = b.x + Math.sin(t + b.p) * 20;
+            x.strokeStyle = x.fillStyle = b.c;
+            x.globalAlpha = 0.34;
+            x.lineWidth = 1.8;
+            x.beginPath(); x.arc(bx, b.y, b.r, 0, TAU); x.stroke();
+            x.font = `900 ${b.r}px "Be Vietnam Pro", sans-serif`;
+            x.fillText('?', bx, b.y + 1);
+            x.globalAlpha = 1;
+          }
+
+          // Periodic celebratory bursts & shockwaves
+          if (t > 2.2 && now > state.nextAuto) {
+            burst(rnd(730, 1200), rnd(100, 600), 34);
+            state.nextAuto = now + 2800;
+          }
+          state.waves = state.waves.filter((w) => w.r < 300);
+          for (const w of state.waves) {
+            w.r += 8 * k;
+            x.strokeStyle = `rgba(226, 232, 240, ${(Math.max(0, 1 - w.r / 300) * 0.44).toFixed(3)})`;
+            x.lineWidth = 2.6;
+            x.beginPath(); x.arc(w.x, w.y, w.r, 0, TAU); x.stroke();
+          }
+          state.sparks = state.sparks.filter((s) => s.life > 0);
+          for (const s of state.sparks) {
+            s.vx *= Math.pow(0.96, k);
+            s.vy = s.vy * Math.pow(0.96, k) + 0.13 * k;
+            s.x += s.vx * k;
+            s.y += s.vy * k;
+            s.life -= 0.014 * k;
+            s.rot += 0.2 * k;
+            x.save();
+            x.translate(s.x, s.y);
+            x.rotate(s.rot);
+            x.globalAlpha = Math.max(0, s.life);
+            x.fillStyle = s.c;
+            x.fillRect(-5, -2.5, 10, 5);
+            x.restore();
+          }
+
+          // 3. Redesigned Precision Broadcast Frame Border & Flowing Light Rails
+          x.globalCompositeOperation = 'source-over';
+          x.save();
+          const m = 24, rad = 18;
+          // Subtle inner frame hairline
+          x.strokeStyle = 'rgba(148, 163, 184, 0.20)';
+          x.lineWidth = 1.25;
+          x.beginPath();
+          if (typeof x.roundRect === 'function') x.roundRect(m, m, W - m * 2, H - m * 2, rad);
+          else x.rect(m, m, W - m * 2, H - m * 2);
+          x.stroke();
+
+          // Flowing luminous laser packets along top & bottom frame rails
+          const spanX = W - m * 2 - rad * 2;
+          const pTop = (t * 0.22) % 1;
+          const txBeam = m + rad + pTop * spanX;
+          const gTop = x.createLinearGradient(txBeam - 90, m, txBeam + 8, m);
+          gTop.addColorStop(0, 'rgba(56, 189, 248, 0)');
+          gTop.addColorStop(0.82, 'rgba(56, 189, 248, 0.90)');
+          gTop.addColorStop(1, '#ffffff');
+          x.strokeStyle = gTop;
+          x.lineWidth = 2.6;
+          x.beginPath(); x.moveTo(Math.max(m + rad, txBeam - 90), m); x.lineTo(txBeam, m); x.stroke();
+
+          const pBot = (t * 0.22 + 0.5) % 1;
+          const bxBeam = (W - m - rad) - pBot * spanX;
+          const gBot = x.createLinearGradient(bxBeam + 90, H - m, bxBeam - 8, H - m);
+          gBot.addColorStop(0, 'rgba(245, 196, 81, 0)');
+          gBot.addColorStop(0.82, 'rgba(245, 196, 81, 0.90)');
+          gBot.addColorStop(1, '#ffffff');
+          x.strokeStyle = gBot;
+          x.lineWidth = 2.6;
+          x.beginPath(); x.moveTo(Math.min(W - m - rad, bxBeam + 90), H - m); x.lineTo(bxBeam, H - m); x.stroke();
+
+          // 4 Luminous Corner HUD Brackets (Gold & Cyan)
+          const bPad = 14, bLen = 34;
+          x.lineWidth = 2.6;
+          x.lineCap = 'round';
+          // Top-left (Gold)
+          x.strokeStyle = 'rgba(245, 196, 81, 0.85)';
+          x.beginPath(); x.moveTo(bPad, bPad + bLen); x.lineTo(bPad, bPad); x.lineTo(bPad + bLen, bPad); x.stroke();
+          // Top-right (Cyan)
+          x.strokeStyle = 'rgba(56, 189, 248, 0.85)';
+          x.beginPath(); x.moveTo(W - bPad - bLen, bPad); x.lineTo(W - bPad, bPad); x.lineTo(W - bPad, bPad + bLen); x.stroke();
+          // Bottom-left (Cyan)
+          x.strokeStyle = 'rgba(56, 189, 248, 0.85)';
+          x.beginPath(); x.moveTo(bPad, H - bPad - bLen); x.lineTo(bPad, H - bPad); x.lineTo(bPad + bLen, H - bPad); x.stroke();
+          // Bottom-right (Gold)
+          x.strokeStyle = 'rgba(245, 196, 81, 0.85)';
+          x.beginPath(); x.moveTo(W - bPad - bLen, H - bPad); x.lineTo(W - bPad, H - bPad); x.lineTo(W - bPad, H - bPad - bLen); x.stroke();
+
+          // Glowing corner anchor dots
+          [
+            [bPad, bPad, '#f5c451'],
+            [W - bPad, bPad, '#38bdf8'],
+            [bPad, H - bPad, '#38bdf8'],
+            [W - bPad, H - bPad, '#f5c451']
+          ].forEach(([cxDot, cyDot, colDot]) => {
+            x.fillStyle = colDot;
+            x.beginPath(); x.arc(cxDot, cyDot, 3.2, 0, TAU); x.fill();
+          });
+          x.restore();
         }
       }
 
