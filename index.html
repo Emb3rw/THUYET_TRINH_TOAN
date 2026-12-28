@@ -1120,7 +1120,7 @@
     }
     .slide[data-slide="9"] .s10-leaders path {
       fill: none; stroke-width: 2.1; stroke-linecap: round; stroke-linejoin: round;
-      stroke-dasharray: 640; stroke-dashoffset: 640;
+      stroke-dasharray: 1200; stroke-dashoffset: 1200;
       transition: stroke-dashoffset 0.72s var(--ease-expo);
     }
     .slide[data-slide="9"] .s10-leaders circle { opacity: 0; transition: opacity 0.3s ease 0.42s; }
@@ -1432,10 +1432,10 @@
 
     /* --- SLIDE 21 (data-slide="20"): MODULAR BENTO DASHBOARD + 12-WEEK RHYTHM --- */
     .slide[data-slide="20"] .s21-bento {
-      flex: 1; display: flex; flex-direction: column; gap: 14px; min-height: 0; max-height: 534px;
+      flex: 1; display: flex; flex-direction: column; gap: 11px; min-height: 0; max-height: 536px;
     }
     .slide[data-slide="20"] .s21-rhythm {
-      flex: 0 0 64px; height: 64px; padding: 0 16px; border-radius: 14px;
+      flex: 0 0 54px; height: 54px; padding: 0 16px; border-radius: 14px;
       display: flex; align-items: center; justify-content: space-between; gap: 12px;
       background: linear-gradient(90deg, rgba(16, 26, 46, 0.94) 0%, rgba(12, 22, 38, 0.96) 100%);
       border: 1.5px solid rgba(56, 189, 248, 0.28);
@@ -1449,7 +1449,7 @@
     .slide[data-slide="20"] .s21-rhythm-val { font-size: 13px; font-weight: 700; color: #e2e8f0; }
     .slide[data-slide="20"] .s21-weeks { flex: 1; display: grid; grid-template-columns: repeat(12, 1fr); gap: 6px; }
     .slide[data-slide="20"] .s21-wk {
-      height: 36px; border-radius: 8px;
+      height: 32px; border-radius: 8px;
       display: flex; align-items: center; justify-content: center;
       font-family: 'JetBrains Mono', monospace; font-size: 10px; font-weight: 800;
       color: #bae6fd; background: rgba(56, 189, 248, 0.12); border: 1px solid rgba(56, 189, 248, 0.34);
@@ -1461,17 +1461,21 @@
       background: rgba(52, 211, 153, 0.18); border-color: rgba(52, 211, 153, 0.62); color: #a7f3d0;
     }
     .slide[data-slide="20"] .s21-main {
-      flex: 1; display: grid; grid-template-columns: 47% 53%; gap: 20px;
-      align-items: stretch; min-height: 0; max-height: 450px;
+      flex: 1; display: grid; grid-template-columns: 49% 51%; gap: 20px;
+      align-items: stretch; min-height: 0; max-height: 470px;
     }
     .slide[data-slide="20"] .s21-col-left {
-      display: flex; flex-direction: column; justify-content: space-between; gap: 12px; min-height: 0;
+      display: flex; flex-direction: column; justify-content: space-between; gap: 9px; min-height: 0;
     }
     .slide[data-slide="20"] .s21-pod {
-      position: relative; overflow: hidden; padding: 13px 18px; border-radius: 15px;
+      position: relative; overflow: hidden; padding: 10px 16px; border-radius: 14px;
       background: linear-gradient(155deg, rgba(22, 34, 56, 0.96) 0%, rgba(12, 20, 34, 0.98) 100%);
-      border: 1.5px solid rgba(148, 163, 184, 0.24); border-left: 4.5px solid var(--cyan);
+      border: 1.5px solid rgba(148, 163, 184, 0.24); border-left: 4.5px solid var(--violet);
       box-shadow: inset 0 1px 0 rgba(255,255,255,0.09), 0 12px 26px rgba(0,0,0,0.40);
+    }
+    .slide[data-slide="20"] .s21-pod--problem {
+      background: linear-gradient(155deg, rgba(16, 36, 62, 0.96) 0%, rgba(10, 18, 32, 0.98) 100%);
+      border-color: rgba(56, 189, 248, 0.46); border-left-color: var(--cyan);
     }
     .slide[data-slide="20"] .s21-pod--tilt {
       border-color: rgba(245, 196, 81, 0.36); border-left-color: var(--gold);
@@ -1483,7 +1487,7 @@
       opacity: 1 !important; transform: perspective(860px) rotateX(0deg) translateY(0);
     }
     .slide[data-slide="20"] .s21-odometer-card {
-      position: relative; overflow: hidden; padding: 15px 20px; border-radius: 16px;
+      position: relative; overflow: hidden; padding: 10px 18px; border-radius: 15px;
       background: linear-gradient(145deg, rgba(10, 56, 44, 0.96) 0%, rgba(10, 24, 36, 0.98) 100%);
       border: 1.5px solid rgba(52, 211, 153, 0.65);
       box-shadow: inset 0 1px 0 rgba(255,255,255,0.12), 0 14px 32px rgba(0,0,0,0.46);
@@ -1501,11 +1505,11 @@
     /* --- SLIDE 22 (data-slide="21"): KINETIC FLOW STEPPER + DUAL-CHAMBER DEPLETION --- */
     .slide[data-slide="21"] .s22-stage {
       flex: 1; display: grid; grid-template-columns: 51% 49%; gap: 20px;
-      align-items: stretch; min-height: 0; max-height: 516px;
+      align-items: stretch; min-height: 0; max-height: 526px;
     }
     .slide[data-slide="21"] .s22-timeline {
       position: relative; display: flex; flex-direction: column; justify-content: center;
-      gap: 15px; padding-left: 48px; min-height: 0; transform: none !important;
+      gap: 10px; padding-left: 48px; min-height: 0; transform: none !important;
     }
     .slide[data-slide="21"] .s22-rail-bg {
       position: absolute; left: 16px; top: 34px; bottom: 42px; width: 4px; border-radius: 99px;
@@ -1514,39 +1518,41 @@
     .slide[data-slide="21"] .s22-rail-fill {
       position: absolute; left: 16px; top: 34px; width: 4px; height: 0%;
       max-height: calc(100% - 76px); border-radius: 99px;
-      background: linear-gradient(180deg, #a78bfa 0%, #38bdf8 52%, #34d399 100%);
+      background: linear-gradient(180deg, #38bdf8 0%, #a78bfa 35%, #f5c451 68%, #34d399 100%);
       box-shadow: 0 0 12px rgba(56, 189, 248, 0.45);
       transition: height 0.65s var(--ease-expo);
     }
     .slide[data-slide="21"] .s22-item { position: relative; }
     .slide[data-slide="21"] .s22-node {
-      position: absolute; left: -48px; top: 14px; width: 36px; height: 36px; border-radius: 50%;
+      position: absolute; left: -48px; top: 10px; width: 34px; height: 34px; border-radius: 50%;
       display: flex; align-items: center; justify-content: center;
-      font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 800;
-      background: #0f1726; border: 2px solid var(--violet); color: #ddd6fe; z-index: 2;
+      font-family: 'JetBrains Mono', monospace; font-size: 11.5px; font-weight: 800;
+      background: #0f1726; border: 2px solid var(--cyan); color: #bae6fd; z-index: 2;
       box-shadow: 0 0 0 4px rgba(6, 9, 15, 0.9);
     }
-    .slide[data-slide="21"] .s22-node--02 { border-color: var(--cyan); color: #bae6fd; }
-    .slide[data-slide="21"] .s22-node--03 { border-color: var(--emerald); color: #a7f3d0; background: #0b2c24; }
+    .slide[data-slide="21"] .s22-node--01 { border-color: var(--cyan); color: #bae6fd; }
+    .slide[data-slide="21"] .s22-node--02v { border-color: var(--violet); color: #ddd6fe; }
+    .slide[data-slide="21"] .s22-node--03g { border-color: var(--gold); color: #fde68a; }
+    .slide[data-slide="21"] .s22-node--04 { border-color: var(--emerald); color: #a7f3d0; background: #0b2c24; }
     .slide[data-slide="21"] .s22-card {
-      padding: 14px 18px; border-radius: 15px;
+      padding: 10px 16px; border-radius: 14px;
       background: linear-gradient(145deg, rgba(22, 32, 52, 0.96) 0%, rgba(12, 19, 34, 0.98) 100%);
       border: 1.5px solid rgba(167, 139, 250, 0.36);
       box-shadow: inset 0 1px 0 rgba(255,255,255,0.08), 0 10px 24px rgba(0,0,0,0.40);
     }
     .slide[data-slide="21"] .s22-kpi-capsule {
-      padding: 14px 18px; border-radius: 18px;
+      padding: 10px 16px; border-radius: 16px;
       background: linear-gradient(135deg, rgba(11, 56, 44, 0.94) 0%, #0b1824 100%);
       border: 1.5px solid rgba(52, 211, 153, 0.65);
       box-shadow: inset 0 1px 0 rgba(255,255,255,0.10), 0 14px 30px rgba(0,0,0,0.44);
     }
     .slide[data-slide="21"] .s22-kpi-pill {
-      display: flex; align-items: center; justify-content: center; margin-top: 8px;
-      padding: 9px 14px; border-radius: 999px; background: rgba(5, 46, 36, 0.88);
+      display: flex; align-items: center; justify-content: center; margin-top: 5px;
+      padding: 6px 14px; border-radius: 999px; background: rgba(5, 46, 36, 0.88);
       border: 1px solid rgba(52, 211, 153, 0.55);
       font-family: 'Be Vietnam Pro', system-ui, sans-serif;
       font-variant-numeric: tabular-nums; letter-spacing: -0.02em;
-      font-size: 25px; font-weight: 900; color: var(--emerald);
+      font-size: 22px; font-weight: 900; color: var(--emerald);
     }
     .slide[data-slide="21"] .s22-right { display: flex; flex-direction: column; gap: 12px; min-height: 0; }
     .slide[data-slide="21"] .s22-meter {
@@ -2254,7 +2260,7 @@
             </div>
           </div>
         </div>
-        <div class="source-note">Nguồn: SGK Chuyên đề Toán 12 · Biểu đồ nến OHLC minh họa · Ảnh: Unsplash &amp; tư liệu nhóm</div>
+        <div class="source-note">Nguồn số liệu: Báo cáo thị trường hằng tháng 01/2024–12/2025 · UBCKNN (ssc.gov.vn) &amp; Sở GDCK TP.HCM (HOSE) · Ảnh: Unsplash</div>
         <div class="slide-num">06 / 24</div>
       </section>
 
@@ -2403,8 +2409,9 @@
             </div>
           </div>
           <svg class="s10-leaders" viewBox="0 0 1164 32" preserveAspectRatio="none" aria-hidden="true">
-            <path d="M582,0 L582,13" stroke="rgba(148,163,184,0.62)" />
-            <path d="M139.5,13 L1024.5,13" stroke="rgba(148,163,184,0.50)" />
+            <path d="M582,0 L582,13" stroke="rgba(148,163,184,0.72)" />
+            <path d="M582,13 L139.5,13" stroke="rgba(148,163,184,0.68)" />
+            <path d="M582,13 L1024.5,13" stroke="rgba(148,163,184,0.68)" />
             <path d="M139.5,13 L139.5,29" stroke="#f5c451" />
             <circle cx="139.5" cy="29" r="3.6" fill="#f5c451" />
             <path d="M434.5,13 L434.5,29" stroke="#38bdf8" />
@@ -2910,7 +2917,7 @@
       <!-- ==================== SLIDE 21: BÀI TẬP 3.17 ANH DƯƠNG (PHẦN a) ==================== -->
       <section class="slide tr-pan-x" data-slide="20">
         <div class="kicker">BÀI TẬP 3.17 · ANH DƯƠNG (PHẦN a)</div>
-        <h2><span class="laser-title">Tích lũy 12 tuần mùa hè với niên kim $0{,}4\%/\text{tuần}$</span></h2>
+        <h2><span class="laser-title">Bài toán Anh Dương (a): Làm thêm 12 tuần mùa hè</span></h2>
         <div class="s21-bento">
           <div class="s21-rhythm" aria-label="Nhịp gửi 12 tuần liên tiếp">
             <div class="s21-rhythm-meta">
@@ -2934,57 +2941,68 @@
           </div>
           <div class="s21-main">
             <div class="s21-col-left">
+              <article class="s21-pod s21-pod--problem step fx-unfold">
+                <span class="pill pill-cyan">BƯỚC 1 · BÀI TOÁN ĐẶT RA</span>
+                <p style="font-size:13.8px; line-height:1.42; color:#f1f5f9; margin-top:4px;">Anh Dương đi làm thêm mùa hè để trang trải học phí đại học: tiết kiệm <b>1,5 triệu đồng/tuần</b> trong <b>12 tuần</b>, đầu tư lãi kép <b>0,4%/tuần</b>. Hỏi sau 12 tuần anh có bao nhiêu tiền?</p>
+              </article>
               <article class="s21-pod step fx-unfold">
-                <span class="pill pill-cyan">01 · TÓM TẮT</span>
-                <p style="font-size:15px; line-height:1.48; color:#e2e8f0; margin-top:6px;">Gửi $P = 1{,}5$ triệu/tuần, lãi kép $i = 0{,}4\% = 0{,}004$/tuần trong $n = 12$ tuần.</p>
+                <span class="pill pill-violet">BƯỚC 2 · TÓM TẮT &amp; CÔNG THỨC</span>
+                <p style="font-size:13.6px; line-height:1.4; color:#e2e8f0; margin-top:4px;">Niên kim gửi đều: $P = 1{,}5$ tr, $i = 0{,}4\% = 0{,}004$, $n = 12 \Rightarrow A = P \cdot \dfrac{(1+i)^n - 1}{i}$.</p>
               </article>
               <article class="s21-pod s21-pod--tilt step">
-                <span class="pill pill-gold">02 · CÔNG THỨC &amp; THAY SỐ</span>
-                <div style="font-size:21px; color:#fef3c7; text-align:center; margin-top:8px;">$$A = P \cdot \dfrac{(1+i)^n - 1}{i} = 1{,}5 \cdot \dfrac{(1{,}004)^{12} - 1}{0{,}004}$$</div>
+                <span class="pill pill-gold">BƯỚC 3 · THAY SỐ &amp; TÍNH TOÁN</span>
+                <div style="font-size:18.5px; color:#fef3c7; text-align:center; margin-top:4px;">$$A = 1{,}5 \cdot \dfrac{(1{,}004)^{12} - 1}{0{,}004} \approx 18{,}4013\text{ (tr)}$$</div>
               </article>
               <article class="s21-odometer-card step fx-spring">
-                <span class="pill pill-emerald">03 · KẾT LUẬN</span>
-                <p style="font-size:14.2px; color:#d1fae5; margin:6px 0 4px;">Tổng số tiền anh Dương tích lũy được sau 12 tuần:</p>
-                <div class="hero-kpi accent-emerald" style="font-size:28px;" data-count-to="18.4013" data-decimals="4" data-suffix=" triệu đồng">18,4013 triệu đồng</div>
+                <span class="pill pill-emerald">BƯỚC 4 · KẾT LUẬN</span>
+                <p style="font-size:13.4px; color:#d1fae5; margin:4px 0 2px;">Tổng số tiền anh Dương tích lũy được sau 12 tuần:</p>
+                <div class="hero-kpi accent-emerald" style="font-size:25px;" data-count-to="18.4013" data-decimals="4" data-suffix=" triệu đồng">18,4013 triệu đồng</div>
               </article>
             </div>
             <div class="s21-chart-shell canvas-box">
-              <span class="canvas-tag">BIỂU ĐỒ TÍCH LŨY NIÊN KIM 12 TUẦN · P = 1,5 TR · i = 0,4%/TUẦN</span>
+              <span class="canvas-tag" id="s21ChartTag">MỤC TIÊU TÍCH LŨY · 12 TUẦN LÀM THÊM MÙA HÈ (P = 1,5 TR/TUẦN)</span>
               <canvas id="cvS21"></canvas>
             </div>
           </div>
         </div>
-        <div class="source-note">Nguồn bài tập: Bài tập 3.17a · SGK Chuyên đề học tập Toán 12</div>
+        <div class="source-note">Nguồn bài toán: Bài 3.17a (trang 68) · SGK Chuyên đề học tập Toán 12 (Kết nối tri thức)</div>
         <div class="slide-num">21 / 24</div>
       </section>
 
       <!-- ==================== SLIDE 22: BÀI TẬP 3.17 ANH DƯƠNG (PHẦN b) ==================== -->
       <section class="slide tr-pan-y" data-slide="21">
         <div class="kicker">BÀI TẬP 3.17 · ANH DƯƠNG (PHẦN b)</div>
-        <h2><span class="laser-title">Rút đều hằng tuần trong 36 tuần năm học mới</span></h2>
+        <h2><span class="laser-title">Bài toán Anh Dương (b): Rút đều chi tiêu 36 tuần năm học</span></h2>
         <div class="s22-stage">
           <div class="s22-timeline">
             <div class="s22-rail-bg"></div>
             <div class="s22-rail-fill"></div>
             <article class="s22-item step fx-rail-r">
-              <span class="s22-node">01</span>
-              <div class="s22-card">
-                <div class="pill pill-violet" style="margin-bottom:5px;">TÓM TẮT</div>
-                <p style="font-size:14.8px; line-height:1.45; color:#e2e8f0; margin:0;">Dùng $V = 18{,}4013$ triệu rút đều trong $n = 36$ tuần, $i = 0{,}004$/tuần.</p>
+              <span class="s22-node s22-node--01">01</span>
+              <div class="s22-card" style="border-color:rgba(56,189,248,0.46);">
+                <div class="pill pill-cyan" style="margin-bottom:4px;">BƯỚC 1 · BÀI TOÁN ĐẶT RA</div>
+                <p style="font-size:13.6px; line-height:1.42; color:#f1f5f9; margin:0;">Khi năm học mới bắt đầu, anh Dương rút một số tiền bằng nhau mỗi tuần từ tài khoản này. Hỏi anh rút <b>nhiều nhất bao nhiêu mỗi tuần</b> trong vòng <b>36 tuần</b>?</p>
               </div>
             </article>
             <article class="s22-item step fx-rail-r">
-              <span class="s22-node s22-node--02">02</span>
-              <div class="s22-card" style="border-color:rgba(56,189,248,0.4);">
-                <div class="pill pill-cyan" style="margin-bottom:5px;">RÚT $P$ TỪ $V$</div>
-                <div style="font-size:20px; color:#f8fafc; padding:4px 0;">$$P = \dfrac{V \cdot i}{1 - (1+i)^{-n}} = \dfrac{18{,}4013 \cdot 0{,}004}{1 - (1{,}004)^{-36}} \approx 0{,}54985$$</div>
+              <span class="s22-node s22-node--02v">02</span>
+              <div class="s22-card" style="border-color:rgba(167,139,250,0.42);">
+                <div class="pill pill-violet" style="margin-bottom:4px;">BƯỚC 2 · TÓM TẮT &amp; CÔNG THỨC</div>
+                <p style="font-size:13.6px; line-height:1.4; color:#e2e8f0; margin:0;">Giá trị hiện tại niên kim: $V = 18{,}4013$ tr, $i = 0{,}004$/tuần, $n = 36 \Rightarrow V = P \cdot \dfrac{1 - (1+i)^{-n}}{i}$.</p>
+              </div>
+            </article>
+            <article class="s22-item step fx-rail-r">
+              <span class="s22-node s22-node--03g">03</span>
+              <div class="s22-card" style="border-color:rgba(245,196,81,0.46);">
+                <div class="pill pill-gold" style="margin-bottom:3px;">BƯỚC 3 · RÚT $P$ &amp; THAY SỐ</div>
+                <div style="font-size:17.5px; color:#fef3c7; padding:2px 0;">$$P = \dfrac{V \cdot i}{1 - (1+i)^{-n}} = \dfrac{18{,}4013 \cdot 0{,}004}{1 - (1{,}004)^{-36}} \approx 0{,}54985$$</div>
               </div>
             </article>
             <article class="s22-item step fx-spring">
-              <span class="s22-node s22-node--03">03</span>
+              <span class="s22-node s22-node--04">04</span>
               <div class="s22-kpi-capsule">
-                <div class="pill pill-emerald" style="margin-bottom:4px;">KẾT LUẬN</div>
-                <p style="font-size:14.2px; color:#d1fae5; margin:0;">Mỗi tuần anh Dương rút được khoảng:</p>
+                <div class="pill pill-emerald" style="margin-bottom:3px;">BƯỚC 4 · KẾT LUẬN</div>
+                <p style="font-size:13.4px; color:#d1fae5; margin:0;">Số tiền rút tối đa mỗi tuần trong 36 tuần:</p>
                 <div class="s22-kpi-pill" data-count-to="549853" data-decimals="0" data-suffix=" đồng/tuần">549.853 đồng/tuần</div>
               </div>
             </article>
@@ -2993,7 +3011,7 @@
             <div class="s22-meter">
               <div class="s22-meter-top">
                 <span>QUỸ CHI TIÊU 36 TUẦN</span>
-                <span class="accent-emerald">18,4013 tr → 0 đ</span>
+                <span class="accent-emerald" id="s22MeterLabel">18,4013 tr → P = ?/tuần</span>
               </div>
               <div class="s22-meter-track"><div class="s22-meter-bar"></div></div>
             </div>
@@ -3003,7 +3021,7 @@
             </div>
           </div>
         </div>
-        <div class="source-note">Nguồn bài tập: Bài tập 3.17b · SGK Chuyên đề học tập Toán 12</div>
+        <div class="source-note">Nguồn bài toán: Bài 3.17b (trang 68) · SGK Chuyên đề học tập Toán 12 (Kết nối tri thức)</div>
         <div class="slide-num">22 / 24</div>
       </section>
 
@@ -3402,12 +3420,24 @@
           if (t1El) t1El.textContent = curStep >= 3 ? '93,46 tr' : '? tr';
           if (t0El) t0El.textContent = curStep >= 4 ? '87,344 tr' : '? tr';
         }
+        if (idx === 20) {
+          const tag21 = document.getElementById('s21ChartTag');
+          if (tag21) {
+            tag21.textContent = curStep >= 4
+              ? 'KẾT QUẢ TÍCH LŨY 12 TUẦN · A ≈ 18,4013 TRIỆU ĐỒNG ✓'
+              : curStep === 3
+              ? 'TÍCH LŨY NIÊN KIM 12 TUẦN · P = 1,5 TR · i = 0,4%/TUẦN'
+              : 'MỤC TIÊU TÍCH LŨY · 12 TUẦN LÀM THÊM MÙA HÈ (P = 1,5 TR/TUẦN)';
+          }
+        }
         if (idx === 21) {
           const shownCnt = slideEl.querySelectorAll('.s22-item.shown').length;
           const fill = slideEl.querySelector('.s22-rail-fill');
-          if (fill) fill.style.height = (shownCnt === 0 ? 0 : shownCnt === 1 ? 30 : shownCnt === 2 ? 68 : 100) + '%';
+          if (fill) fill.style.height = (shownCnt <= 1 ? 12 : shownCnt === 2 ? 42 : shownCnt === 3 ? 72 : 100) + '%';
           const bar = slideEl.querySelector('.s22-meter-bar');
-          if (bar) bar.style.transform = 'scaleX(' + (shownCnt >= 3 ? 0.08 : shownCnt === 2 ? 0.52 : 1) + ')';
+          if (bar) bar.style.transform = 'scaleX(' + (shownCnt >= 4 ? 0.06 : shownCnt === 3 ? 0.42 : 1) + ')';
+          const mLabel = document.getElementById('s22MeterLabel');
+          if (mLabel) mLabel.textContent = shownCnt >= 4 ? '18,4013 tr → 0 đ (549.853đ/tuần)' : '18,4013 tr → P = ?/tuần';
         }
       }
 
@@ -3525,41 +3555,35 @@
       }, { passive: true });
 
       // ============================================================
-      // 6. REALISTIC 32-CANDLE OHLC DATASET FOR SLIDE 5 (ZERO SINE!)
+      // 6. OFFICIAL 24-MONTH VN-INDEX & HOSE LIQUIDITY (01/2024 – 12/2025)
+      // Source: UBCKNN (ssc.gov.vn) & Sở GDCK TP.HCM (HOSE - hsx.vn)
       // ============================================================
-      const OHLC_DATA = [
-        { p:'P1',  o:1584, h:1596, l:1572, c:1580, v:540  },
-        { p:'P2',  o:1580, h:1592, l:1569, c:1574, v:495  },
-        { p:'P3',  o:1574, h:1591, l:1570, c:1586, v:520  },
-        { p:'P4',  o:1586, h:1598, l:1579, c:1582, v:460  },
-        { p:'P5',  o:1582, h:1590, l:1566, c:1571, v:610  },
-        { p:'P6',  o:1571, h:1594, l:1568, c:1589, v:645  },
-        { p:'P7',  o:1589, h:1606, l:1583, c:1599, v:510  },
-        { p:'P8',  o:1599, h:1609, l:1587, c:1593, v:480  },
-        { p:'P9',  o:1593, h:1614, l:1589, c:1608, v:670  },
-        { p:'P10', o:1608, h:1625, l:1602, c:1619, v:790  },
-        { p:'P11', o:1619, h:1652, l:1616, c:1646, v:1240 },
-        { p:'P12', o:1646, h:1668, l:1639, c:1661, v:1120 },
-        { p:'P13', o:1661, h:1674, l:1646, c:1652, v:740  },
-        { p:'P14', o:1652, h:1686, l:1648, c:1679, v:1360 },
-        { p:'P15', o:1679, h:1702, l:1672, c:1695, v:1210 },
-        { p:'P16', o:1695, h:1708, l:1678, c:1684, v:820  },
-        { p:'P17', o:1684, h:1696, l:1665, c:1670, v:890  },
-        { p:'P18', o:1670, h:1688, l:1658, c:1662, v:760  },
-        { p:'P19', o:1662, h:1679, l:1651, c:1674, v:690  },
-        { p:'P20', o:1674, h:1695, l:1669, c:1688, v:850  },
-        { p:'P21', o:1688, h:1716, l:1682, c:1709, v:1180 },
-        { p:'P22', o:1709, h:1728, l:1701, c:1722, v:1090 },
-        { p:'P23', o:1722, h:1735, l:1706, c:1712, v:780  },
-        { p:'P24', o:1712, h:1724, l:1694, c:1701, v:840  },
-        { p:'P25', o:1701, h:1729, l:1698, c:1724, v:970  },
-        { p:'P26', o:1724, h:1749, l:1719, c:1742, v:1310 },
-        { p:'P27', o:1742, h:1762, l:1735, c:1756, v:1260 },
-        { p:'P28', o:1756, h:1768, l:1738, c:1744, v:890  },
-        { p:'P29', o:1744, h:1759, l:1731, c:1751, v:760  },
-        { p:'P30', o:1751, h:1774, l:1746, c:1768, v:1380 },
-        { p:'P31', o:1768, h:1782, l:1758, c:1775, v:1290 },
-        { p:'P32', o:1775, h:1788, l:1764, c:1784, v:1420 }
+      const VNINDEX_BASE_2023 = 1129.93;
+      const VNINDEX_HOSE_24M = [
+        { m:'01/24', c:1164.31, val:16.531 },
+        { m:'02/24', c:1252.73, val:20.670 },
+        { m:'03/24', c:1284.09, val:26.495 },
+        { m:'04/24', c:1209.52, val:21.374 },
+        { m:'05/24', c:1261.72, val:21.594 },
+        { m:'06/24', c:1245.32, val:22.914 },
+        { m:'07/24', c:1251.51, val:16.848 },
+        { m:'08/24', c:1283.87, val:16.476 },
+        { m:'09/24', c:1287.94, val:15.918 },
+        { m:'10/24', c:1264.48, val:15.951 },
+        { m:'11/24', c:1250.46, val:14.156 },
+        { m:'12/24', c:1266.78, val:14.535 },
+        { m:'01/25', c:1265.05, val:11.337 },
+        { m:'02/25', c:1305.36, val:15.782 },
+        { m:'03/25', c:1306.86, val:20.806 },
+        { m:'04/25', c:1226.30, val:23.309 },
+        { m:'05/25', c:1332.60, val:21.656 },
+        { m:'06/25', c:1376.07, val:20.957 },
+        { m:'07/25', c:1502.52, val:34.993 },
+        { m:'08/25', c:1682.21, val:49.556 },
+        { m:'09/25', c:1661.70, val:34.007 },
+        { m:'10/25', c:1639.65, val:33.549 },
+        { m:'11/25', c:1690.99, val:22.727 },
+        { m:'12/25', c:1784.49, val:23.627 }
       ];
       function calcSMA(arr, period) {
         return arr.map((_, i) => {
@@ -3568,8 +3592,7 @@
           return sum / period;
         });
       }
-      const OHLC_MA5 = calcSMA(OHLC_DATA, 5);
-      const OHLC_MA10 = calcSMA(OHLC_DATA, 10);
+      const VNINDEX_MA3 = calcSMA(VNINDEX_HOSE_24M, 3);
 
       // ============================================================
       // 7. PRECISION MANIM COORDINATE GRID & CHART UTILITIES
@@ -3820,84 +3843,140 @@
           }
           const c = prepCanvas('cvS5Ohlc'); if (!c) return;
           const { ctx, w, h } = c;
-          const pad = { t: 28, r: 78, b: 30, l: 14 };
+          const pad = { t: 30, r: 84, b: 30, l: 16 };
           const plotW = w - pad.l - pad.r, plotH = h - pad.t - pad.b;
-          const volH = plotH * 0.22, priceH = plotH - volH - 10, volTop = pad.t + priceH + 10;
-          const pMin = 1550, pMax = 1800, maxVol = 1650;
-          const stepX = plotW / OHLC_DATA.length;
+          const volH = plotH * 0.25, priceH = plotH - volH - 14, volTop = pad.t + priceH + 14;
+          const pMin = 1100, pMax = 1880, maxVal = 56;
+          const stepX = plotW / VNINDEX_HOSE_24M.length;
           const xAt = (i) => pad.l + stepX * (i + 0.5);
           const yPrice = (v) => pad.t + priceH * (1 - (v - pMin) / (pMax - pMin));
-          const yVol = (v) => volTop + volH * (1 - v / maxVol);
+          const yVol = (v) => volTop + volH * (1 - v / maxVal);
 
           // Price gridlines & ticks
           ctx.font = '600 10px "JetBrains Mono", monospace'; ctx.textBaseline = 'middle';
-          for (let pr = pMin; pr <= pMax + 0.01; pr += 50) {
+          [1100, 1300, 1500, 1700, 1850].forEach((pr) => {
             const y = Math.round(yPrice(pr)) + 0.5;
             ctx.strokeStyle = 'rgba(148,163,184,0.11)'; ctx.lineWidth = 1;
             ctx.beginPath(); ctx.moveTo(pad.l, y); ctx.lineTo(pad.l + plotW, y); ctx.stroke();
-            ctx.fillStyle = '#7e8ca4'; ctx.textAlign = 'left'; ctx.fillText(pr.toFixed(1) + 'k', pad.l + plotW + 8, y);
-          }
-          // Volume separator
-          ctx.strokeStyle = 'rgba(148,163,184,0.22)'; ctx.beginPath(); ctx.moveTo(pad.l, volTop - 5); ctx.lineTo(pad.l + plotW, volTop - 5); ctx.stroke();
-          // Session ticks
-          ctx.textAlign = 'center'; ctx.textBaseline = 'top';
-          for (let i = 0; i < OHLC_DATA.length; i++) {
-            if (i === 0 || (i + 1) % 4 === 0) {
-              const x = Math.round(xAt(i)) + 0.5;
-              ctx.strokeStyle = 'rgba(148,163,184,0.06)'; ctx.beginPath(); ctx.moveTo(x, pad.t); ctx.lineTo(x, volTop + volH); ctx.stroke();
-              ctx.fillStyle = '#7e8ca4'; ctx.fillText(OHLC_DATA[i].p, x, volTop + volH + 8);
-            }
-          }
-          // Legend
-          ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
-          [{ l: 'OHLC (VND)', col: '#10b981', x: pad.l + 4 }, { l: 'MA5', col: '#f5c451', x: pad.l + 96 }, { l: 'MA10', col: '#22d3ee', x: pad.l + 148 }].forEach((it) => {
-            ctx.fillStyle = it.col; ctx.fillRect(it.x, 11, 10, 3.5);
-            ctx.fillStyle = '#cbd5e1'; ctx.fillText(it.l, it.x + 14, 13);
+            ctx.fillStyle = '#7e8ca4'; ctx.textAlign = 'left'; ctx.fillText(pr.toLocaleString('vi-VN'), pad.l + plotW + 8, y);
+          });
+          // Volume pane separator & ticks
+          ctx.strokeStyle = 'rgba(148,163,184,0.22)'; ctx.beginPath(); ctx.moveTo(pad.l, volTop - 6); ctx.lineTo(pad.l + plotW, volTop - 6); ctx.stroke();
+          [25, 50].forEach((vv) => {
+            const y = Math.round(yVol(vv)) + 0.5;
+            ctx.strokeStyle = 'rgba(148,163,184,0.07)'; ctx.lineWidth = 1;
+            ctx.beginPath(); ctx.moveTo(pad.l, y); ctx.lineTo(pad.l + plotW, y); ctx.stroke();
+            ctx.fillStyle = '#64748b'; ctx.textAlign = 'left'; ctx.fillText(vv + 'k tỷ', pad.l + plotW + 8, y);
+          });
+          // Year divider 2024 | 2025
+          const yrX = Math.round((xAt(11) + xAt(12)) / 2) + 0.5;
+          ctx.save(); ctx.setLineDash([4, 5]); ctx.strokeStyle = 'rgba(148,163,184,0.26)'; ctx.lineWidth = 1;
+          ctx.beginPath(); ctx.moveTo(yrX, pad.t); ctx.lineTo(yrX, volTop + volH); ctx.stroke(); ctx.restore();
+          ctx.font = '800 9.5px "JetBrains Mono", monospace'; ctx.fillStyle = 'rgba(148,163,184,0.52)';
+          ctx.textAlign = 'right'; ctx.fillText('2024', yrX - 8, pad.t + 10);
+          ctx.textAlign = 'left';  ctx.fillText('2025', yrX + 8, pad.t + 10);
+
+          // Month ticks
+          ctx.textAlign = 'center'; ctx.textBaseline = 'top'; ctx.font = '600 9.5px "JetBrains Mono", monospace';
+          [0, 3, 6, 9, 11, 14, 17, 20, 23].forEach((i) => {
+            const x = Math.round(xAt(i)) + 0.5;
+            ctx.strokeStyle = 'rgba(148,163,184,0.06)'; ctx.beginPath(); ctx.moveTo(x, pad.t); ctx.lineTo(x, volTop + volH); ctx.stroke();
+            ctx.fillStyle = (i === 11 || i === 23) ? '#cbd5e1' : '#7e8ca4';
+            ctx.fillText(VNINDEX_HOSE_24M[i].m, x, volTop + volH + 8);
           });
 
-          const prog = Math.min(1, tSec / 2.6);
-          const rev = prog * OHLC_DATA.length;
-          const full = Math.floor(rev), frac = rev - full;
-          const vis = Math.min(OHLC_DATA.length, full + (frac > 0 ? 1 : 0));
-          const bw = Math.max(4, Math.floor(stepX * 0.58));
+          // Legend
+          ctx.textAlign = 'left'; ctx.textBaseline = 'middle'; ctx.font = '700 9.5px "JetBrains Mono", monospace';
+          ctx.fillStyle = '#38bdf8'; ctx.beginPath(); ctx.arc(pad.l + 5, 13, 3.6, 0, Math.PI * 2); ctx.fill();
+          ctx.fillStyle = '#cbd5e1'; ctx.fillText('VN-INDEX (HOSE)', pad.l + 13, 13);
+          ctx.fillStyle = '#f5c451'; ctx.fillRect(pad.l + 118, 11.5, 11, 3);
+          ctx.fillStyle = '#cbd5e1'; ctx.fillText('MA3', pad.l + 133, 13);
+          ctx.fillStyle = '#10b981'; ctx.fillRect(pad.l + 168, 9, 7, 8);
+          ctx.fillStyle = '#cbd5e1'; ctx.fillText('GTGD BQ (nghìn tỷ/ngày)', pad.l + 179, 13);
 
-          // Volume + Candles
+          const prog = Math.min(1, tSec / 2.4);
+          const rev = prog * VNINDEX_HOSE_24M.length;
+          const full = Math.floor(rev), frac = rev - full;
+          const vis = Math.min(VNINDEX_HOSE_24M.length, full + (frac > 0 ? 1 : 0));
+          const bw = Math.max(5, Math.floor(stepX * 0.56));
+
+          // Bottom pane: HOSE average daily liquidity bars
           for (let i = 0; i < vis; i++) {
-            const d = OHLC_DATA[i], lt = i < full ? 1 : (1 - Math.pow(1 - frac, 3));
-            const cx = xAt(i), bull = d.c >= d.o, col = bull ? '#10b981' : '#f43f5e';
-            const yv = yVol(d.v * lt);
-            ctx.fillStyle = bull ? 'rgba(16,185,129,0.32)' : 'rgba(244,63,94,0.32)';
-            ctx.fillRect(cx - bw / 2, yv, bw, volTop + volH - yv);
-            const yO = yPrice(d.o), yC = yPrice(d.o + (d.c - d.o) * lt), yH = yPrice(d.o + (d.h - d.o) * lt), yL = yPrice(d.o + (d.l - d.o) * lt);
-            ctx.strokeStyle = col; ctx.lineWidth = 1.5;
-            ctx.beginPath(); ctx.moveTo(cx, yH); ctx.lineTo(cx, yL); ctx.stroke();
-            ctx.fillStyle = col; ctx.fillRect(cx - bw / 2, Math.min(yO, yC), bw, Math.max(1.5, Math.abs(yC - yO)));
+            const d = VNINDEX_HOSE_24M[i];
+            const prevC = i === 0 ? VNINDEX_BASE_2023 : VNINDEX_HOSE_24M[i - 1].c;
+            const lt = i < full ? 1 : (1 - Math.pow(1 - frac, 3));
+            const cx = xAt(i), bull = d.c >= prevC;
+            const yv = yVol(d.val * lt);
+            ctx.fillStyle = bull ? 'rgba(16,185,129,0.52)' : 'rgba(244,63,94,0.48)';
+            ctx.beginPath(); ctx.roundRect(cx - bw / 2, yv, bw, Math.max(1, volTop + volH - yv), [3, 3, 0, 0]); ctx.fill();
           }
-          // MA5 & MA10
-          [[OHLC_MA10, '#22d3ee', 1.6], [OHLC_MA5, '#f5c451', 2.0]].forEach(([ser, col, lw]) => {
-            ctx.strokeStyle = col; ctx.lineWidth = lw; ctx.beginPath(); let started = false;
+
+          // Top pane: VN-Index gradient area + line + MA3 + monthly dots
+          if (vis > 0) {
+            ctx.save(); ctx.beginPath();
+            ctx.moveTo(xAt(0), pad.t + priceH);
             for (let i = 0; i < vis; i++) {
-              if (ser[i] === null) continue;
-              const px = xAt(i), py = yPrice(ser[i]);
-              if (!started) { ctx.moveTo(px, py); started = true; } else ctx.lineTo(px, py);
+              const d = VNINDEX_HOSE_24M[i];
+              const prevC = i === 0 ? VNINDEX_BASE_2023 : VNINDEX_HOSE_24M[i - 1].c;
+              const lt = i < full ? 1 : (1 - Math.pow(1 - frac, 3));
+              ctx.lineTo(xAt(i), yPrice(prevC + (d.c - prevC) * lt));
+            }
+            ctx.lineTo(xAt(vis - 1), pad.t + priceH); ctx.closePath();
+            const areaG = ctx.createLinearGradient(0, pad.t, 0, pad.t + priceH);
+            areaG.addColorStop(0, 'rgba(56,189,248,0.24)'); areaG.addColorStop(1, 'rgba(56,189,248,0.01)');
+            ctx.fillStyle = areaG; ctx.fill(); ctx.restore();
+
+            ctx.strokeStyle = '#38bdf8'; ctx.lineWidth = 2.8; ctx.lineJoin = 'round'; ctx.beginPath();
+            for (let i = 0; i < vis; i++) {
+              const d = VNINDEX_HOSE_24M[i];
+              const prevC = i === 0 ? VNINDEX_BASE_2023 : VNINDEX_HOSE_24M[i - 1].c;
+              const lt = i < full ? 1 : (1 - Math.pow(1 - frac, 3));
+              const px = xAt(i), py = yPrice(prevC + (d.c - prevC) * lt);
+              if (i === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py);
             }
             ctx.stroke();
-          });
-          // Live right-axis price badge
-          if (vis > 0) {
-            const last = OHLC_DATA[vis - 1], lt = (vis - 1) < full ? 1 : (1 - Math.pow(1 - frac, 3));
-            const curP = last.o + (last.c - last.o) * lt;
-            const pct = ((curP - OHLC_DATA[0].o) / OHLC_DATA[0].o) * 100;
-            const ly = yPrice(curP);
-            ctx.save(); ctx.strokeStyle = pct >= 0 ? 'rgba(16,185,129,0.75)' : 'rgba(244,63,94,0.75)'; ctx.setLineDash([4, 4]); ctx.lineWidth = 1.2;
+
+            ctx.strokeStyle = '#f5c451'; ctx.lineWidth = 1.9; ctx.beginPath(); let mStarted = false;
+            for (let i = 0; i < vis; i++) {
+              if (VNINDEX_MA3[i] === null) continue;
+              const px = xAt(i), py = yPrice(VNINDEX_MA3[i]);
+              if (!mStarted) { ctx.moveTo(px, py); mStarted = true; } else ctx.lineTo(px, py);
+            }
+            ctx.stroke();
+
+            for (let i = 0; i < vis; i++) {
+              const d = VNINDEX_HOSE_24M[i];
+              const prevC = i === 0 ? VNINDEX_BASE_2023 : VNINDEX_HOSE_24M[i - 1].c;
+              const lt = i < full ? 1 : (1 - Math.pow(1 - frac, 3));
+              const px = xAt(i), py = yPrice(prevC + (d.c - prevC) * lt);
+              ctx.fillStyle = d.c >= prevC ? '#38bdf8' : '#fb7185';
+              ctx.beginPath(); ctx.arc(px, py, (i === 11 || i === 23) ? 4.4 : 2.9, 0, Math.PI * 2); ctx.fill();
+            }
+
+            // Key historical callouts
+            if (vis > 11) {
+              drawTagPill(ctx, xAt(11) - 18, yPrice(1266.78) + 22, '12/24: 1.266,8 (+12,1%)', '#38bdf8');
+            }
+            if (vis > 19) {
+              drawTagPill(ctx, xAt(19) - 48, volTop + 10, '08/25: 49,6k tỷ/ngày', '#10b981');
+            }
+
+            // Live right-axis badge (vs 29/12/2023 = 1,129.93)
+            const last = VNINDEX_HOSE_24M[vis - 1];
+            const prevL = (vis - 1) === 0 ? VNINDEX_BASE_2023 : VNINDEX_HOSE_24M[vis - 2].c;
+            const ltL = (vis - 1) < full ? 1 : (1 - Math.pow(1 - frac, 3));
+            const curC = prevL + (last.c - prevL) * ltL;
+            const pct = ((curC - VNINDEX_BASE_2023) / VNINDEX_BASE_2023) * 100;
+            const ly = yPrice(curC);
+            ctx.save(); ctx.strokeStyle = 'rgba(56,189,248,0.72)'; ctx.setLineDash([4, 4]); ctx.lineWidth = 1.2;
             ctx.beginPath(); ctx.moveTo(pad.l, ly); ctx.lineTo(pad.l + plotW, ly); ctx.stroke(); ctx.restore();
-            const bx = pad.l + plotW + 4, by = Math.max(pad.t, Math.min(pad.t + priceH - 32, ly - 16));
-            ctx.fillStyle = pct >= 0 ? '#10b981' : '#f43f5e';
-            ctx.beginPath(); ctx.roundRect(bx, by, pad.r - 8, 32, 5); ctx.fill();
-            ctx.fillStyle = pct >= 0 ? '#04120c' : '#fff'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+            const bx = pad.l + plotW + 4, by = Math.max(pad.t + 2, Math.min(pad.t + priceH - 34, ly - 17));
+            ctx.fillStyle = '#0ea5e9';
+            ctx.beginPath(); ctx.roundRect(bx, by, pad.r - 8, 34, 5); ctx.fill();
+            ctx.fillStyle = '#04131f'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
             ctx.font = '800 10.5px "JetBrains Mono", monospace';
-            ctx.fillText(curP.toFixed(2).replace('.', ',') + 'k', bx + (pad.r - 8) / 2, by + 10);
-            ctx.fillText((pct >= 0 ? '+' : '') + pct.toFixed(1).replace('.', ',') + '%', bx + (pad.r - 8) / 2, by + 23);
+            ctx.fillText(curC.toFixed(1).replace('.', ',').replace(/\B(?=(\d{3})+(?!\d))/g, '.'), bx + (pad.r - 8) / 2, by + 11);
+            ctx.fillText((pct >= 0 ? '+' : '') + pct.toFixed(1).replace('.', ',') + '%', bx + (pad.r - 8) / 2, by + 24);
           }
         }
 
@@ -4629,7 +4708,7 @@
         }
 
         else if (idx === 20) {
-          // SLIDE 21 (data-slide="20"): BT 3.17 Anh Dương (a) — Exact 12-Week Annuity Accumulation
+          // SLIDE 21 (data-slide="20"): BT 3.17 Anh Dương (a) — Step-Reactive 12-Week Annuity Accumulation
           const c = prepCanvas('cvS21'); if (!c) return;
           const { ctx, w, h } = c;
           const g = drawMathGrid(ctx, w, h, {
@@ -4638,23 +4717,44 @@
             xFmt: (v) => 'T' + v, yFmt: (v) => v + ' tr',
             xLabel: 'Tuần gửi (n₁ = 12)', yLabel: 'Tổng tích lũy (triệu)'
           });
-          const iRate = 0.004, maxW = Math.floor(12 * ease);
-          for (let k = 1; k <= maxW; k++) {
-            const principal = 1.5 * k;
-            const total = 1.5 * (Math.pow(1 + iRate, k) - 1) / iRate;
+          const iRate = 0.004;
+          for (let k = 1; k <= 12; k++) {
+            const barE = Math.max(0, Math.min(1, (ease * 13.5 - (k - 1)) / 1.5));
+            const principal = 1.5 * k * barE;
+            const total = 1.5 * (Math.pow(1 + iRate, k) - 1) / iRate * barE;
             const cx = g.toX(k), bw = 20;
-            ctx.fillStyle = 'rgba(56,189,248,0.68)'; ctx.fillRect(cx - bw / 2, g.toY(principal), bw, g.toY(0) - g.toY(principal));
-            ctx.fillStyle = '#f5c451'; ctx.fillRect(cx - bw / 2, g.toY(total), bw, g.toY(principal) - g.toY(total));
+            ctx.fillStyle = 'rgba(56,189,248,0.68)';
+            ctx.fillRect(cx - bw / 2, g.toY(principal), bw, g.toY(0) - g.toY(principal));
+            if (curStep >= 3) {
+              const intFactor = curStep >= 4 ? 1 : stEase;
+              const yTop = principal + (total - principal) * intFactor;
+              ctx.fillStyle = '#f5c451';
+              ctx.fillRect(cx - bw / 2, g.toY(yTop), bw, Math.max(1.5, g.toY(principal) - g.toY(yTop)));
+            } else if (curStep === 2) {
+              const yTop = principal + (total - principal) * 0.6;
+              ctx.fillStyle = 'rgba(245,196,81,0.34)';
+              ctx.fillRect(cx - bw / 2, g.toY(yTop), bw, Math.max(1, g.toY(principal) - g.toY(yTop)));
+            }
           }
-          if (maxW >= 12) {
+          if (curStep <= 1) {
+            ctx.save(); ctx.setLineDash([4, 4]); ctx.strokeStyle = 'rgba(245,196,81,0.75)'; ctx.lineWidth = 1.6;
+            ctx.strokeRect(g.toX(12) - 11, g.toY(18.6), 22, g.toY(18) - g.toY(18.6)); ctx.restore();
+            drawTagPill(ctx, g.toX(6.4), g.toY(19.6), '12 tuần gửi vốn (18 tr) + Lãi kép = ? tr', '#38bdf8');
+          } else if (curStep === 2) {
+            drawTagPill(ctx, g.toX(6.8), g.toY(19.6), 'Công thức: A = P · [(1 + i)¹² − 1] / i', '#a78bfa');
+          } else {
             const a12 = 1.5 * (Math.pow(1.004, 12) - 1) / 0.004; // 18.4013
-            ctx.fillStyle = '#34d399'; ctx.beginPath(); ctx.arc(g.toX(12), g.toY(a12), 6, 0, Math.PI * 2); ctx.fill();
-            drawTagPill(ctx, g.toX(8.4), g.toY(19.6), 'Tuần 12: A ≈ 18,4013 triệu ✓', '#34d399');
+            if (curStep >= 4) {
+              ctx.fillStyle = '#34d399'; ctx.beginPath(); ctx.arc(g.toX(12), g.toY(a12), 6, 0, Math.PI * 2); ctx.fill();
+              drawTagPill(ctx, g.toX(8.0), g.toY(19.6), 'Tuần 12: A ≈ 18,4013 triệu đồng ✓', '#34d399');
+            } else {
+              drawTagPill(ctx, g.toX(8.0), g.toY(19.6), 'A ≈ 18,4013 triệu (lãi kép ≈ 0,40 tr)', '#f5c451');
+            }
           }
         }
 
         else if (idx === 21) {
-          // SLIDE 22 (data-slide="21"): BT 3.17 Anh Dương (b) — Exact 36-Week Annuity Drawdown (18.4013 -> 0)
+          // SLIDE 22 (data-slide="21"): BT 3.17 Anh Dương (b) — Step-Reactive 36-Week Annuity Drawdown
           const c = prepCanvas('cvS22'); if (!c) return;
           const { ctx, w, h } = c;
           const g = drawMathGrid(ctx, w, h, {
@@ -4664,19 +4764,47 @@
             xLabel: 'Tuần rút tiền (n₂ = 36)', yLabel: 'Số dư còn lại (triệu)'
           });
           const iRate = 0.004, V0 = 18.4013, Pdraw = V0 * iRate / (1 - Math.pow(1 + iRate, -36));
-          const maxW = 36 * ease;
-          ctx.save(); ctx.strokeStyle = '#34d399'; ctx.lineWidth = 3.2; ctx.beginPath();
-          let bal = V0;
-          ctx.moveTo(g.toX(0), g.toY(bal));
-          for (let k = 1; k <= Math.floor(maxW); k++) {
-            bal = Math.max(0, bal * (1 + iRate) - Pdraw);
-            ctx.lineTo(g.toX(k), g.toY(bal));
+          ctx.fillStyle = '#f5c451'; ctx.beginPath(); ctx.arc(g.toX(0), g.toY(V0), 5.5, 0, Math.PI * 2); ctx.fill();
+          drawTagPill(ctx, g.toX(10.8), g.toY(18.8), 'Đầu năm học: V = 18,4013 tr', '#f5c451');
+
+          if (curStep <= 1) {
+            ctx.save(); ctx.setLineDash([6, 6]); ctx.strokeStyle = 'rgba(56,189,248,0.65)'; ctx.lineWidth = 2.4;
+            ctx.beginPath(); ctx.moveTo(g.toX(0), g.toY(V0)); ctx.quadraticCurveTo(g.toX(18), g.toY(9.8), g.toX(36), g.toY(0)); ctx.stroke(); ctx.restore();
+            drawTagPill(ctx, g.toX(25.2), g.toY(5.6), 'Rút đều 36 tuần → P = ? đ/tuần', '#38bdf8');
+          } else if (curStep === 2) {
+            ctx.save(); ctx.setLineDash([6, 6]); ctx.strokeStyle = 'rgba(167,139,250,0.75)'; ctx.lineWidth = 2.6;
+            ctx.beginPath(); ctx.moveTo(g.toX(0), g.toY(V0)); ctx.quadraticCurveTo(g.toX(18), g.toY(9.8), g.toX(36), g.toY(0)); ctx.stroke(); ctx.restore();
+            drawTagPill(ctx, g.toX(24.5), g.toY(6.2), 'V = P · [1 − (1 + i)⁻³⁶] / i', '#a78bfa');
+          } else {
+            const drawProg = curStep >= 4 ? 1 : stEase;
+            const maxW = 36 * drawProg;
+            const maxInt = Math.floor(maxW);
+            const fracW = maxW - maxInt;
+            ctx.save(); ctx.strokeStyle = '#34d399'; ctx.lineWidth = 3.2; ctx.beginPath();
+            let bal = V0;
+            ctx.moveTo(g.toX(0), g.toY(bal));
+            let lastX = 0, lastBal = V0;
+            for (let k = 1; k <= maxInt; k++) {
+              bal = Math.max(0, bal * (1 + iRate) - Pdraw);
+              ctx.lineTo(g.toX(k), g.toY(bal));
+              lastX = k; lastBal = bal;
+            }
+            if (maxInt < 36 && fracW > 0) {
+              const nextBal = Math.max(0, bal * (1 + iRate) - Pdraw);
+              lastX = maxInt + fracW;
+              lastBal = bal + (nextBal - bal) * fracW;
+              ctx.lineTo(g.toX(lastX), g.toY(lastBal));
+            }
+            ctx.stroke();
+            ctx.lineTo(g.toX(lastX), g.toY(0)); ctx.lineTo(g.toX(0), g.toY(0)); ctx.closePath();
+            ctx.fillStyle = 'rgba(52,211,153,0.12)'; ctx.fill(); ctx.restore();
+            if (drawProg >= 0.96) {
+              ctx.fillStyle = '#34d399'; ctx.beginPath(); ctx.arc(g.toX(36), g.toY(0), 5.5, 0, Math.PI * 2); ctx.fill();
+            }
+            drawTagPill(ctx, g.toX(25.2), g.toY(5.6),
+              curStep >= 4 ? 'Rút tối đa: 549.853 đồng/tuần → 0đ ✓' : 'Tính toán: P ≈ 0,54985 triệu/tuần',
+              curStep >= 4 ? '#34d399' : '#f5c451');
           }
-          ctx.stroke();
-          ctx.lineTo(g.toX(Math.floor(maxW)), g.toY(0)); ctx.lineTo(g.toX(0), g.toY(0)); ctx.closePath();
-          ctx.fillStyle = 'rgba(52,211,153,0.12)'; ctx.fill(); ctx.restore();
-          drawTagPill(ctx, g.toX(10.5), g.toY(18.8), 'Đầu năm học: 18,4013 tr', '#f5c451');
-          if (maxW >= 35) drawTagPill(ctx, g.toX(27), g.toY(5.2), 'Rút đều 549.853đ/tuần → 0đ', '#34d399');
         }
 
         else if (idx === 22) {
